@@ -1,0 +1,9 @@
+nohup: ignoring input
+ * Serving Flask app 'printBuktiDaftarRevisiFormulir_coba_rev2'
+ * Debug mode: on
+[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on https://sert.metrologi.ska:5005
+[33mPress CTRL+C to quit[0m
+ * Restarting with stat
+ * Debugger is active!
+ * Debugger PIN: 380-788-182
